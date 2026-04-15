@@ -1,0 +1,207 @@
+.managementSection {
+  background:
+    radial-gradient(1200px 420px at 15% -15%, rgba(148, 79, 232, 0.28), transparent 60%),
+    radial-gradient(900px 340px at 85% 120%, rgba(112, 56, 201, 0.22), transparent 60%),
+    linear-gradient(110deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0) 35%),
+    #190538;
+  padding: 56px 0 64px;
+  overflow: hidden;
+}
+
+.managementContainer {
+  width: min(100%, 1600px);
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0;
+  position: relative;
+}
+
+.headingWrap {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.title {
+  margin: 0;
+  color: #ffffff;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 3.4vw, 2.85rem);
+  font-weight: 700;
+  letter-spacing: 0.012em;
+}
+
+.subtitle {
+  margin: 8px 0 0;
+  color: rgba(232, 222, 251, 0.86);
+  font-size: clamp(0.9rem, 1.2vw, 1.02rem);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.managementSwiper {
+  padding: 6px 6px 40px;
+}
+
+.managementSwiper :global(.swiper-wrapper) {
+  align-items: stretch;
+}
+
+.managementSwiper :global(.swiper-slide) {
+  height: auto;
+}
+
+.managementSwiper :global(.swiper-pagination-bullet) {
+  width: 10px;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.55);
+  opacity: 1;
+}
+
+.managementSwiper :global(.swiper-pagination-bullet-active) {
+  background: #c9a35c;
+  box-shadow: 0 0 0 3px rgba(201, 163, 92, 0.24);
+}
+
+.memberCard {
+  background: linear-gradient(180deg, #ffffff 0%, #f8f8fb 100%);
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 14px 34px rgba(8, 2, 20, 0.34);
+  height: 100%;
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+}
+
+.memberCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 44px rgba(8, 2, 20, 0.4);
+}
+
+.imageWrap {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+}
+
+.memberImage {
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: linear-gradient(180deg, rgba(28, 8, 56, 0.12) 20%, rgba(24, 7, 49, 0.78) 100%);
+  opacity: 0;
+  transition: opacity 0.28s ease;
+  padding-bottom: 18px;
+}
+
+.memberCard:hover .overlay {
+  opacity: 1;
+}
+
+.memberCard:hover .memberImage {
+  transform: scale(1.06);
+}
+
+.socials {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.socials button {
+  width: 38px;
+  height: 38px;
+  border: 1px solid rgba(255, 255, 255, 0.86);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.22s ease;
+  backdrop-filter: blur(3px);
+}
+
+.socials button:hover {
+  background: #ffffff;
+  color: #2a0c53;
+  transform: translateY(-2px);
+}
+
+.cardBody {
+  text-align: center;
+  padding: 16px 14px 18px;
+  border-top: 1px solid #ece8f3;
+}
+
+.cardBody h3 {
+  margin: 0;
+  color: #242938;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.1rem, 1.45vw, 1.36rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.role {
+  margin: 6px 0 0;
+  color: #7f5e2c;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: clamp(0.84rem, 0.95vw, 0.92rem);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+@media (max-width: 1200px) {
+  .managementSwiper {
+    padding-bottom: 30px;
+  }
+
+  .subtitle {
+    font-size: 0.88rem;
+  }
+
+  .cardBody h3 {
+    font-size: 1.2rem;
+  }
+
+  .role {
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .managementSection {
+    padding: 40px 0 48px;
+  }
+
+  .managementContainer {
+    padding: 0 12px;
+  }
+
+  .cardBody {
+    padding: 14px 12px 16px;
+  }
+
+  .cardBody h3 {
+    font-size: 1.16rem;
+  }
+
+  .role {
+    font-size: 0.78rem;
+  }
+
+  .subtitle {
+    font-size: 0.76rem;
+    letter-spacing: 0.03em;
+  }
+}

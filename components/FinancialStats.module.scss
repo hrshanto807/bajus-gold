@@ -1,0 +1,181 @@
+.financialSection {
+   background:
+    radial-gradient(1200px 420px at 15% -15%, rgba(148, 79, 232, 0.28), transparent 60%),
+    radial-gradient(900px 340px at 85% 120%, rgba(112, 56, 201, 0.22), transparent 60%),
+    linear-gradient(110deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0) 35%),
+    #190538;
+  padding: 42px 0 56px;
+  margin-bottom: 48px;
+}
+
+.financialContainer {
+  width: min(100%, 1600px);
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.sectionTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.sectionTitle {
+  margin: 0;
+  color: #f4c746;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.7rem, 2.8vw, 2.6rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.sectionMore {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.sectionMore:hover {
+  color: #f4c746;
+}
+
+.goldGrid {
+  row-gap: 22px;
+}
+
+.goldCard {
+   background:
+    radial-gradient(1200px 420px at 15% -15%, rgba(148, 79, 232, 0.28), transparent 60%),
+    radial-gradient(900px 340px at 85% 120%, rgba(112, 56, 201, 0.22), transparent 60%),
+    linear-gradient(110deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0) 35%),
+    #190538;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 16px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.02), 0 18px 34px rgba(2, 8, 18, 0.45);
+  padding: 20px 18px 16px;
+  height: 100%;
+  transition: transform 0.24s ease, box-shadow 0.24s ease, border-color 0.24s ease;
+}
+
+.goldCard:hover {
+  transform: translateY(-6px);
+  border-color: rgba(244, 199, 70, 0.45);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.04), 0 24px 40px rgba(2, 8, 18, 0.56);
+}
+
+.goldCardHead {
+  min-height: 90px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.goldCardKarat {
+  margin: 0;
+  color: #f4c746;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.4rem, 3.7vw, 3.2rem);
+  line-height: 1;
+}
+
+.goldCardKaratLabel {
+  margin: 6px 0 0;
+  color: #f4c746;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.6rem, 2.2vw, 2rem);
+  line-height: 1;
+}
+
+.goldCardTraditional {
+  margin: 0;
+  color: #f4c746;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.7rem, 2.4vw, 2.2rem);
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.goldCardImageWrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  margin: 8px 0 14px;
+}
+
+.goldCardImage {
+  object-fit: contain;
+  filter: drop-shadow(0 10px 16px rgba(0, 0, 0, 0.55));
+}
+
+.goldCardPrice {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  gap: 8px;
+  color: #f4c746;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.goldCardPrice span {
+  font-size: clamp(2.2rem, 3.2vw, 3rem);
+  line-height: 1;
+}
+
+.goldCardPrice small {
+  font-size: clamp(1.25rem, 1.75vw, 1.7rem);
+  line-height: 1;
+}
+
+.goldCardUnderline {
+  width: 84px;
+  height: 3px;
+  border-radius: 999px;
+  margin: 12px auto 0;
+  background: linear-gradient(90deg, #d01547 0%, #ff4369 100%);
+}
+
+@media (max-width: 1200px) {
+  .financialSection {
+    padding: 36px 0 46px;
+  }
+
+  .goldCard {
+    border-radius: 14px;
+    padding: 18px 14px 14px;
+  }
+}
+
+@media (max-width: 576px) {
+  .financialContainer {
+    padding: 0 12px;
+  }
+
+  .sectionTop {
+    margin-bottom: 14px;
+  }
+
+  .sectionMore {
+    font-size: 0.8rem;
+  }
+
+  .goldCardHead {
+    min-height: 74px;
+  }
+
+  .goldCardPrice span {
+    font-size: 2rem;
+  }
+
+  .goldCardPrice small {
+    font-size: 1.12rem;
+  }
+}

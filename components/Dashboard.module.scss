@@ -1,0 +1,827 @@
+.dashboardSection {
+  padding: 40px 0 50px;
+}
+
+.featureSection {
+  background: linear-gradient(180deg, #0a0410 0%, #1a0f2e 50%, #241549 100%);
+  padding: 90px 0 110px;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: "";
+    position: absolute;
+    width: 450px;
+    height: 450px;
+    background: radial-gradient(circle, rgba(156, 111, 205, 0.12) 0%, transparent 70%);
+    border-radius: 50%;
+    top: -120px;
+    right: -180px;
+    z-index: 0;
+  }
+
+  &::after {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    background: radial-gradient(circle, rgba(212, 147, 47, 0.08) 0%, transparent 70%);
+    border-radius: 50%;
+    bottom: -80px;
+    left: -120px;
+    z-index: 0;
+  }
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 60px;
+  position: relative;
+  z-index: 1;
+}
+
+.sectionTitle {
+  color: #ffffff;
+  font-size: clamp(2rem, 3.8vw, 2.9rem);
+  font-family: "Segoe UI", -apple-system, sans-serif;
+  font-weight: 700;
+  margin: 0 0 10px;
+  letter-spacing: -0.4px;
+  text-shadow: 0 1px 8px rgba(0, 0, 0, 0.25);
+  word-spacing: 0.1px;
+}
+
+.sectionSubtitle {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: clamp(0.93rem, 1.4vw, 1.18rem);
+  font-weight: 400;
+  margin: 0;
+  letter-spacing: 0.25px;
+}
+
+.featureGrid {
+  position: relative;
+  z-index: 1;
+  row-gap: 24px;
+}
+
+.featureCard {
+  position: relative;
+  height: 100%;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 42px 32px 38px;
+  overflow: hidden;
+  border: 1px solid #e8e3f0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  box-shadow: 0 8px 28px rgba(103, 58, 183, 0.08), 0 2px 6px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+
+  &:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 16px 48px rgba(156, 111, 205, 0.18), 0 4px 10px rgba(0, 0, 0, 0.08);
+    border-color: rgba(212, 147, 47, 0.3);
+
+    .cardWave {
+      top: 0;
+    }
+
+    .cardIconWrapper {
+      transform: scale(1.12) rotate(4deg);
+      box-shadow: 0 12px 28px rgba(212, 147, 47, 0.35);
+    }
+
+    .cardTitle {
+      color: #9c6fcd;
+    }
+
+    .cardButton {
+      background: linear-gradient(135deg, #d4932f 0%, #c1862a 100%);
+      box-shadow: 0 8px 20px rgba(212, 147, 47, 0.3);
+      transform: translateY(-3px);
+    }
+  }
+}
+
+.featureCardNew {
+  position: relative;
+  height: 100%;
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid rgba(200, 180, 220, 0.2);
+  display: flex;
+  flex-direction: column;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.12), 0 2px 8px rgba(0, 0, 0, 0.06);
+  cursor: pointer;
+
+  &:hover {
+    transform: translateY(-14px);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.18), 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-color: rgba(212, 147, 47, 0.4);
+
+    .cardIconArea {
+      transform: scale(1.15) rotate(-5deg);
+      filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.2));
+    }
+
+    .cardTitleNew {
+      color: #2a1547;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    }
+
+    .cardButtonNew {
+      background: #1a0f2e;
+      box-shadow: 0 8px 24px rgba(26, 15, 46, 0.35);
+      transform: translateY(-3px);
+    }
+  }
+}
+
+.cardImageSection {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.imageOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, rgba(100, 60, 20, 0.25) 0%, rgba(0, 0, 0, 0.1) 100%);
+  z-index: 2;
+}
+
+.cardIconArea {
+  font-size: 90px;
+  color: rgba(255, 255, 255, 0.95);
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  filter: drop-shadow(0 8px 16px rgba(0, 0, 0, 0.3));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 3;
+}
+
+.wavyDivider {
+  position: relative;
+  width: 100%;
+  height: 60px;
+  display: block;
+  margin: 0;
+  margin-top: -1px;
+}
+
+.cardIconWrapper {
+  width: 96px;
+  height: 96px;
+  background: linear-gradient(135deg, #d4932f 0%, #c9932f 100%);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 26px;
+  transition: all 0.35s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  box-shadow: 0 10px 24px rgba(212, 147, 47, 0.22);
+  position: relative;
+  z-index: 2;
+
+  .iconLarge {
+    font-size: 46px;
+    color: #ffffff;
+    filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.12));
+  }
+}
+
+.cardContentSection {
+  padding: 36px 28px 32px;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.cardTitleNew {
+  color: #2a1547;
+  font-size: clamp(1.3rem, 2vw, 1.6rem);
+  font-family: "Segoe UI", -apple-system, sans-serif;
+  font-weight: 700;
+  margin: 0 0 16px;
+  letter-spacing: -0.3px;
+  line-height: 1.3;
+  transition: all 0.35s ease;
+}
+
+.cardDescriptionNew {
+  color: #5a5266;
+  font-size: clamp(0.9rem, 1.2vw, 1rem);
+  font-family: "Segoe UI", -apple-system, sans-serif;
+  font-weight: 400;
+  line-height: 1.7;
+  margin: 0;
+  flex-grow: 1;
+  letter-spacing: 0.2px;
+  margin-bottom: 24px;
+}
+
+.cardButtonNew {
+  align-self: center;
+  padding: 13px 42px;
+  border: 2px solid #1a0f2e;
+  border-radius: 28px;
+  background: #1a0f2e;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  box-shadow: 0 6px 18px rgba(26, 15, 46, 0.25);
+  font-family: "Segoe UI", -apple-system, sans-serif;
+
+  &:hover {
+    background: #0f0618;
+    border-color: #0f0618;
+  }
+
+  &:active {
+    transform: translateY(1px);
+  }
+}
+
+.cardWave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 60px;
+  background: url('data:image/svg+xml,<svg viewBox="0 0 1200 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><path d="M0,64L100,69.3C200,75,400,85,600,90.7C800,96,1000,96,1100,96L1200,96L1200,120L1100,120C1000,120,800,120,600,120C400,120,200,120,100,120L0,120Z" fill="url(%23waveGradient)" fill-opacity="0.3"></path><defs><linearGradient id="waveGradient" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" style="stop-color:rgb(156,111,205);stop-opacity:0.3" /><stop offset="100%" style="stop-color:rgb(212,147,47);stop-opacity:0.1" /></linearGradient></defs></svg>');
+  background-repeat: repeat-x;
+  background-position: 0 20px;
+  background-size: 1200px 60px;
+  opacity: 0;
+  transition: all 0.6s ease;
+  top: 10px;
+  z-index: 1;
+}
+
+.iconLarge {
+  font-size: 48px;
+}
+
+.dashboardContainer {
+   width: min(100%, 1600px);
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 0;
+}
+
+.dashboardCard,
+.newsPanel {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(103, 58, 183, 0.08), 0 1px 4px rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(200, 180, 220, 0.3);
+}
+
+.dashboardCard {
+  padding: 32px;
+}
+
+.newsPanel {
+  padding: 28px;
+}
+
+.cardHeading {
+  margin-bottom: 24px;
+  color: #2a1547;
+  font-size: clamp(1.65rem, 3vw, 2.1rem);
+  font-family: "Segoe UI", -apple-system, sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.filterPanel {
+  background: #f8f6fc;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(200, 170, 230, 0.25);
+}
+
+.formLabel {
+  display: block;
+  margin-bottom: 6px;
+  color: #4a4058;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.formControl {
+  border: 1px solid #d8d2e3;
+  background: #ffffff;
+  min-height: 40px;
+  color: #3a3645;
+  font-size: 0.95rem;
+  border-radius: 8px;
+  padding: 8px 12px;
+  transition: all 0.2s ease;
+}
+
+.formControl:focus {
+  border-color: #9c6fcd;
+  box-shadow: 0 0 0 3px rgba(156, 111, 205, 0.12);
+  outline: none;
+}
+
+.searchButton {
+  width: 100%;
+  min-height: 40px;
+  border: 0;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #d4932f 0%, #c9932f 100%);
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(212, 147, 47, 0.25);
+
+  &:hover {
+    background: linear-gradient(135deg, #c1862a 0%, #b98526 100%);
+    box-shadow: 0 6px 14px rgba(212, 147, 47, 0.35);
+    transform: translateY(-1px);
+  }
+}
+
+.quickFilters {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 12px;
+  margin-top: 14px;
+  color: #5a5266;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.quickActions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.quickButton {
+  border: 1.5px solid #d8cce8;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #5a5266;
+  padding: 6px 14px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.3px;
+  transition: all 0.25s ease;
+  cursor: pointer;
+
+  &:hover {
+    border-color: #9c6fcd;
+    background: #f5f0fa;
+    color: #6b4a9f;
+  }
+}
+
+.chartArea {
+  position: relative;
+  height: 490px;
+  background: linear-gradient(135deg, rgba(103, 58, 183, 0.02) 0%, rgba(157, 111, 205, 0.02) 100%);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.chartArea canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.newsPanel h2 {
+  margin-bottom: 22px;
+  color: #2a1547;
+  font-family: "Segoe UI", -apple-system, sans-serif;
+  font-size: clamp(1.65rem, 3vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.newsList {
+  display: grid;
+  gap: 16px;
+}
+
+.newsCard {
+  overflow: hidden;
+  border-radius: 14px;
+  background: #fafbfc;
+  box-shadow: 0 2px 8px rgba(103, 58, 183, 0.06), 0 1px 2px rgba(0, 0, 0, 0.02);
+  border: 1px solid rgba(200, 180, 220, 0.2);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(103, 58, 183, 0.15), 0 2px 4px rgba(0, 0, 0, 0.05);
+    border-color: rgba(156, 111, 205, 0.4);
+  }
+}
+
+.newsImageWrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 8;
+  overflow: hidden;
+  background: linear-gradient(135deg, #e8dff5 0%, #d8cde6 100%);
+}
+
+.newsImage {
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.newsCard:hover .newsImage {
+  transform: scale(1.05);
+}
+
+.newsBody {
+  padding: 16px;
+}
+
+.newsBody h3 {
+  margin: 0;
+  color: #2a1547;
+  font-size: clamp(0.95rem, 2vw, 1.25rem);
+  font-family: "Segoe UI", -apple-system, sans-serif;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.3px;
+}
+
+.newsBody p {
+  margin: 6px 0 0;
+  color: #6b6270;
+  font-size: clamp(0.8rem, 1.5vw, 0.95rem);
+  font-family: "Segoe UI", -apple-system, sans-serif;
+  line-height: 1.5;
+}
+
+@media (max-width: 1200px) {
+  .featureSection {
+    padding: 70px 0 90px;
+  }
+
+  .sectionHeader {
+    margin-bottom: 48px;
+  }
+
+  .featureCardNew {
+    border-radius: 18px;
+  }
+
+  .cardImageSection {
+    height: 180px;
+  }
+
+  .cardIconArea {
+    font-size: 80px;
+  }
+
+  .cardContentSection {
+    padding: 32px 26px 28px;
+  }
+
+  .cardTitleNew {
+    font-size: 1.35rem;
+    margin-bottom: 14px;
+  }
+
+  .cardDescriptionNew {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  .cardButtonNew {
+    padding: 12px 38px;
+    font-size: 0.9rem;
+  }
+
+  .featureCard {
+    padding: 36px 24px;
+  }
+
+  .cardIconWrapper {
+    width: 90px;
+    height: 90px;
+    margin-bottom: 24px;
+  }
+
+  .cardTitle {
+    font-size: 1.35rem;
+    margin-bottom: 10px;
+  }
+
+  .cardDescription {
+    font-size: 0.95rem;
+  }
+
+  .dashboardCard {
+    padding: 26px;
+  }
+
+  .newsPanel {
+    padding: 24px;
+  }
+
+  .chartArea {
+    min-height: 340px;
+  }
+}
+
+@media (max-width: 992px) {
+  .featureSection {
+    padding: 60px 0 80px;
+  }
+
+  .sectionHeader {
+    margin-bottom: 44px;
+  }
+
+  .sectionTitle {
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+  }
+
+  .cardImageSection {
+    height: 160px;
+  }
+
+  .cardIconArea {
+    font-size: 72px;
+  }
+
+  .cardContentSection {
+    padding: 28px 24px 24px;
+  }
+
+  .cardTitleNew {
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+  }
+
+  .cardDescriptionNew {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 18px;
+  }
+
+  .cardButtonNew {
+    padding: 11px 34px;
+    font-size: 0.85rem;
+  }
+
+  .dashboardSection {
+    padding: 32px 0 40px;
+  }
+
+  .dashboardCard {
+    padding: 22px;
+  }
+
+  .newsPanel {
+    padding: 22px;
+    margin-top: 0;
+  }
+
+  .quickFilters {
+    justify-content: flex-start;
+    flex-direction: row;
+    gap: 8px;
+    margin-top: 12px;
+  }
+
+  .quickButton {
+    padding: 5px 12px;
+    font-size: 0.8rem;
+  }
+
+  .chartArea {
+    min-height: 300px;
+    padding: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .featureSection {
+    padding: 50px 0 70px;
+  }
+
+  .featureSection::before {
+    width: 250px;
+    height: 250px;
+    top: 0;
+    right: -80px;
+  }
+
+  .featureSection::after {
+    width: 200px;
+    height: 200px;
+    bottom: 0;
+    left: -60px;
+  }
+
+  .sectionHeader {
+    margin-bottom: 40px;
+  }
+
+  .sectionTitle {
+    font-size: 1.9rem;
+    margin-bottom: 8px;
+  }
+
+  .featureCardNew {
+    border-radius: 16px;
+  }
+
+  .cardImageSection {
+    height: 150px;
+  }
+
+  .cardIconArea {
+    font-size: 65px;
+  }
+
+  .cardContentSection {
+    padding: 26px 22px 22px;
+  }
+
+  .cardTitleNew {
+    font-size: 1.2rem;
+    margin-bottom: 12px;
+  }
+
+  .cardDescriptionNew {
+    font-size: 0.88rem;
+    line-height: 1.55;
+    margin-bottom: 16px;
+  }
+
+  .cardButtonNew {
+    padding: 10px 32px;
+    font-size: 0.82rem;
+  }
+
+  .dashboardCard,
+  .newsPanel {
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(103, 58, 183, 0.06);
+  }
+
+  .cardHeading {
+    font-size: 1.5rem;
+    margin-bottom: 18px;
+  }
+
+  .filterPanel {
+    padding: 14px;
+  }
+}
+
+@media (max-width: 576px) {
+  .featureSection {
+    padding: 40px 0 56px;
+  }
+
+  .featureSection::before {
+    width: 180px;
+    height: 180px;
+    top: -30px;
+    right: -80px;
+  }
+
+  .featureSection::after {
+    width: 140px;
+    height: 140px;
+    bottom: -30px;
+    left: -70px;
+  }
+
+  .dashboardContainer {
+    padding: 0 12px;
+  }
+
+  .sectionHeader {
+    margin-bottom: 32px;
+  }
+
+  .sectionTitle {
+    font-size: 1.5rem;
+    margin-bottom: 8px;
+  }
+
+  .featureCardNew {
+    border-radius: 14px;
+  }
+
+  .cardImageSection {
+    height: 140px;
+  }
+
+  .cardIconArea {
+    font-size: 58px;
+  }
+
+  .cardContentSection {
+    padding: 24px 20px 20px;
+  }
+
+  .cardTitleNew {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+  }
+
+  .cardDescriptionNew {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    margin-bottom: 14px;
+  }
+
+  .cardButtonNew {
+    padding: 9px 28px;
+    font-size: 0.78rem;
+    letter-spacing: 0.4px;
+  }
+
+  .featureCard:hover {
+    transform: translateY(-8px);
+  }
+
+  .dashboardCard,
+  .newsPanel {
+    padding: 16px;
+    border-radius: 10px;
+  }
+
+  .cardHeading {
+    font-size: 1.3rem;
+    margin-bottom: 14px;
+  }
+
+  .filterPanel {
+    padding: 12px;
+    margin-bottom: 14px;
+  }
+
+  .formControl {
+    min-height: 36px;
+    font-size: 0.9rem;
+  }
+
+  .searchButton {
+    min-height: 36px;
+    font-size: 0.85rem;
+  }
+
+  .newsPanel h2 {
+    font-size: 1.4rem;
+    margin-bottom: 16px;
+  }
+
+  .newsList {
+    gap: 12px;
+  }
+
+  .newsBody {
+    padding: 12px;
+  }
+
+  .newsBody h3 {
+    font-size: 0.95rem;
+  }
+
+  .newsBody p {
+    font-size: 0.8rem;
+  }
+}
